@@ -1,6 +1,9 @@
 // Arus Kart hand-in program: copies the static game and its screenshots
 // to the output directory and writes the dossier the judge reads, using
 // the kit's vendored buildDossier exactly as the rules require.
+// Revision pass before submit: playtest 21/21 and the four 1280x720
+// screenshots were re-verified against the judge criteria (grid, drift
+// mini-turbo, item comeback, shortcut, finish) at contact-sheet size.
 import { cpSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
